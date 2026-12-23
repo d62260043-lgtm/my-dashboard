@@ -12,11 +12,17 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   deals:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
@@ -29,7 +35,8 @@ jobs:
           git add deals.json
           if ! git diff --cached --quiet; then
             git commit -m "deals: $(date -u +%FT%TZ)"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           else
             echo "no changes"
           fi

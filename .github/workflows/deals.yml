@@ -1,0 +1,31 @@
+name: Update deals
+
+on:
+  schedule:
+    - cron: '0 * * * *'   # каждый час
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch deals
+        run: node fetch_deals.js
+      - name: Commit
+        run: |
+          git config user.name "dashboard-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add deals.json
+          if ! git diff --cached --quiet; then
+            git commit -m "deals: $(date -u +%FT%TZ)"
+            git push
+          else
+            echo "no changes"
+          fi

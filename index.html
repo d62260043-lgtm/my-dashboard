@@ -37,6 +37,8 @@
   .day .v span { color:var(--dim); font-weight:400; font-size:11px; }
   .sun { display:flex; justify-content:space-between; margin-top:10px; font-size:12px; color:var(--dim); }
   .sun b { color:var(--text); font-weight:600; }
+  .advice { margin-top:8px; font-size:12px; color:var(--gold); background:rgba(245,196,81,.08);
+            border:1px solid rgba(245,196,81,.25); border-radius:10px; padding:8px 10px; }
 
   /* календарь */
   .cal { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; text-align:center; font-size:12px; }
@@ -45,7 +47,7 @@
   .cal .d.today { background:var(--gold); color:#1a1400; font-weight:800; }
   .cal .d.month { color:var(--text); }
 
-  /* скидки */
+  /* скидки / топ */
   .deal { display:flex; gap:10px; align-items:center; padding:8px 0; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
   .deal:last-child { border-bottom:0; }
   .deal img { width:80px; height:45px; object-fit:cover; border-radius:8px; background:#0c0f15; flex:0 0 auto; }
@@ -60,7 +62,24 @@
   textarea:focus { outline:none; border-color:var(--gold); }
   .saved { font-size:11px; color:var(--green); margin-top:6px; text-align:right; min-height:14px; }
 
-  /* кнопки */
+  /* курсы */
+  .rates { display:flex; gap:8px; }
+  .rate { flex:1; background:#11161f; border:1px solid var(--line); border-radius:12px; padding:10px 6px; text-align:center; }
+  .rate .c { color:var(--dim); font-size:11px; }
+  .rate .v { font-weight:800; font-size:16px; margin-top:2px; }
+
+  /* факт / цитата */
+  .quote { font-size:14px; line-height:1.5; font-style:italic; }
+  .quote .author { display:block; margin-top:8px; color:var(--dim); font-style:normal; font-size:12px; text-align:right; }
+
+  /* обо мне */
+  .about { display:flex; flex-direction:column; gap:6px; font-size:13px; }
+  .about .row { display:flex; justify-content:space-between; gap:10px; border-bottom:1px dashed var(--line); padding-bottom:5px; }
+  .about .row:last-child { border-bottom:0; }
+  .about .k { color:var(--dim); }
+  .about .v { text-align:right; font-weight:600; }
+
+  /* таймер */
   .btn { border:0; border-radius:12px; padding:14px; font-size:15px; font-weight:800; color:#1a1400;
          background:linear-gradient(180deg,#ffd977,var(--gold)); width:100%; }
   .btn:active { transform:scale(.98); }
@@ -88,6 +107,7 @@
   <div class="card">
     <div class="title">Погода · Ангарск</div>
     <div class="weather-main" id="weatherMain"><div class="err">Загрузка...</div></div>
+    <div class="advice hidden" id="advice"></div>
     <div class="hours" id="hours"></div>
     <div class="days" id="days"></div>
     <div class="sun" id="sun"></div>
@@ -99,15 +119,47 @@
   </div>
 
   <div class="card">
+    <div class="title">Курс валют (ЦБ)</div>
+    <div class="rates" id="rates"><div class="err">Загрузка...</div></div>
+  </div>
+
+  <div class="card">
     <div class="title">Лучшие скидки Steam</div>
     <div id="deals"><div class="err">Загрузка...</div></div>
     <button class="btn ghost hidden" id="moreDeals" style="margin-top:10px">Показать ещё 5</button>
   </div>
 
   <div class="card">
+    <div class="title">Топ продаж Steam</div>
+    <div id="topSales"><div class="err">Загрузка...</div></div>
+  </div>
+
+  <div class="card">
     <div class="title">Заметка дня</div>
     <textarea id="note" placeholder="Что нужно сделать / не забыть..."></textarea>
     <div class="saved" id="saved"></div>
+  </div>
+
+  <div class="card">
+    <div class="title">Факт дня</div>
+    <div class="quote" id="fact">Загрузка...</div>
+  </div>
+
+  <div class="card">
+    <div class="title">Цитата дня</div>
+    <div class="quote" id="quote">Загрузка...</div>
+  </div>
+
+  <div class="card">
+    <div class="title">Обо мне</div>
+    <div class="about">
+      <div class="row"><span class="k">Учёба</span><span class="v">9 класс → ухожу после 9</span></div>
+      <div class="row"><span class="k">Экзамены</span><span class="v">Физика, Информатика</span></div>
+      <div class="row"><span class="k">Игры</span><span class="v">D&D, CS2, Minecraft (РБ)</span></div>
+      <div class="row"><span class="k">Собака</span><span class="v">Цвергшнауцер · прогулка 20:00</span></div>
+      <div class="row"><span class="k">Спорт</span><span class="v">Зал (2-й год), до этого 3 года конькобежка</span></div>
+      <div class="row"><span class="k">Рост / вес</span><span class="v">185 см / 110 кг</span></div>
+    </div>
   </div>
 
   <div class="card">
@@ -153,6 +205,15 @@ const WMO = {0:'Ясно',1:'Малооблачно',2:'Облачно',3:'Па�
 const WMO_IC = {0:'☀️',1:'🌤',2:'⛅',3:'☁️',45:'🌫',48:'🌫',51:'🌦',53:'🌦',55:'🌦',61:'🌧',63:'🌧',65:'🌧',
   71:'❄️',73:'❄️',75:'❄️',77:'❄️',80:'🌧',81:'🌧',82:'⛈',85:'🌨',86:'🌨',95:'⛈',96:'⛈',99:'⛈'};
 
+function clothingAdvice(temp, wind, feels) {
+  if (temp <= -25) return 'Надень всё, что есть. Шапка, шарф, перчатки обязательны. На улице ' + Math.round(temp) + '°, ощущается ' + Math.round(feels) + '°.';
+  if (temp <= -10) return 'Тёплая куртка, шапка, перчатки. Не геройствуй.';
+  if (temp <= 0) return 'Куртка, шапка. Ветер ' + Math.round(wind) + ' м/с — может продувать.';
+  if (temp <= 10) return 'Куртка или плотная толстовка.';
+  if (temp <= 18) return 'Лёгкая куртка или кофта.';
+  return 'Можно в футболке.';
+}
+
 async function loadWeather() {
   const main = document.getElementById('weatherMain');
   try {
@@ -170,7 +231,10 @@ async function loadWeather() {
       'Ветер ' + Math.round(c.wind_speed_10m) + ' м/с<br>' +
       'Влажность ' + c.relative_humidity_2m + '%</div>';
 
-    // почасовой: сейчас + 3ч + 6ч + 9ч
+    const adv = document.getElementById('advice');
+    adv.textContent = clothingAdvice(c.temperature_2m, c.wind_speed_10m, c.apparent_temperature);
+    adv.classList.remove('hidden');
+
     const nowIdx = j.hourly.time.findIndex(t => new Date(t) >= new Date());
     const hoursEl = document.getElementById('hours');
     hoursEl.innerHTML = [0, 3, 6, 9].map(offset => {
@@ -184,7 +248,6 @@ async function loadWeather() {
         '<div class="v">' + Math.round(j.hourly.temperature_2m[i]) + '°</div></div>';
     }).join('');
 
-    // 3 дня (завтра..послезавтра)
     const daysEl = document.getElementById('days');
     const daysNames = ['вс','пн','вт','ср','чт','пт','сб'];
     daysEl.innerHTML = j.daily.time.slice(1, 4).map((t, k) => {
@@ -195,7 +258,6 @@ async function loadWeather() {
         '<div class="v">' + Math.round(j.daily.temperature_2m_max[k + 1]) + '° <span>' + Math.round(j.daily.temperature_2m_min[k + 1]) + '°</span></div></div>';
     }).join('');
 
-    // восход/закат
     const sr = new Date(j.daily.sunrise[0]).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
     const ss = new Date(j.daily.sunset[0]).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
     document.getElementById('sun').innerHTML =
@@ -215,7 +277,7 @@ function renderCalendar() {
   document.getElementById('calTitle').textContent = monthNames[month] + ' ' + year;
 
   const first = new Date(year, month, 1);
-  const startDay = (first.getDay() + 6) % 7; // пн=0
+  const startDay = (first.getDay() + 6) % 7;
   const daysInMonth = new Date(year, month + 1, 0).getDate();
   const todayDate = now.getDate();
 
@@ -228,6 +290,25 @@ function renderCalendar() {
   document.getElementById('cal').innerHTML = html;
 }
 renderCalendar();
+
+/* ---------- курсы валют ---------- */
+async function loadRates() {
+  const el = document.getElementById('rates');
+  try {
+    const r = await fetch('https://www.cbr-xml-daily.ru/daily_json.js');
+    const j = await r.json();
+    const want = ['USD', 'EUR', 'CNY'];
+    el.innerHTML = want.map(code => {
+      const v = j.Valute[code];
+      if (!v) return '';
+      return '<div class="rate"><div class="c">' + code + '</div><div class="v">' + v.Value.toFixed(2) + ' ₽</div></div>';
+    }).join('');
+  } catch (e) {
+    el.innerHTML = '<div class="err">Не удалось загрузить курс</div>';
+  }
+}
+loadRates();
+setInterval(loadRates, 60 * 60 * 1000);
 
 /* ---------- скидки ---------- */
 let allDeals = [], shownDeals = 5;
@@ -262,6 +343,25 @@ document.getElementById('moreDeals').addEventListener('click', () => {
 });
 loadDeals();
 
+/* ---------- топ продаж Steam ---------- */
+async function loadTopSales() {
+  const el = document.getElementById('topSales');
+  try {
+    const r = await fetch('deals.json?_=' + Date.now(), { cache: 'no-store' });
+    const j = await r.json();
+    const top = j.top_sales || [];
+    if (!top.length) { el.innerHTML = '<div class="err">Нет данных</div>'; return; }
+    el.innerHTML = top.map(p =>
+      '<a class="deal" href="' + p.url + '" target="_blank" rel="noopener">' +
+      '<img src="' + p.photo + '" alt="" onerror="this.style.display=\'none\'">' +
+      '<div><div class="name">' + p.title + '</div>' +
+      '<div class="price">' + (p.final || '—') + '</div></div></a>').join('');
+  } catch (e) {
+    el.innerHTML = '<div class="err">Не удалось загрузить топ</div>';
+  }
+}
+loadTopSales();
+
 /* ---------- заметка ---------- */
 const noteEl = document.getElementById('note');
 const savedEl = document.getElementById('saved');
@@ -275,6 +375,72 @@ noteEl.addEventListener('input', () => {
     setTimeout(() => savedEl.textContent = '', 1500);
   }, 400);
 });
+
+/* ---------- факт дня ---------- */
+const FACTS = [
+  'Мёд не портится: археологи находили съедобный мёд в гробницах возрастом 3000 лет.',
+  'Осьминог имеет три сердца и голубую кровь.',
+  'Венера вращается в обратную сторону по сравнению с большинством планет.',
+  'Бананы — это ягоды, а малина — нет.',
+  'Человеческий мозг потребляет около 20% всей энергии тела.',
+  'Свет от Солнца до Земли идёт примерно 8 минут 20 секунд.',
+  'У кошек нет ключиц, поэтому они могут пролезать в узкие щели.',
+  'Самая длинная река в мире — Нил (или Амазонка, спорят до сих пор).',
+  'В одном кубическом сантиметре крови около 5 миллионов эритроцитов.',
+  'Бетховен не слышал свои поздние произведения — он был глух.',
+  'Молния бьёт в Землю около 100 раз в секунду.',
+  'Страусы не прячут голову в песок — это миф.',
+  'Вода в океане на глубине ниже 1000 метров почти не изучена.',
+  'Первый компьютерный баг — это реальная моль, застрявшая в реле в 1947 году.',
+  'Кофеин действует примерно 6 часов, потом выводится.',
+  'Самый высокий водопад — Анхель в Венесуэле, почти 1000 метров.',
+  'У человека около 600 мышц.',
+  'Сердце человека делает около 100 тысяч ударов в день.',
+  'Пламя свечи в невесомости становится круглым.',
+  'Титан — единственный металл, который не плавится в атмосфере Земли при обычных условиях.',
+  'Улитки могут спать до 3 лет.',
+  'Эйфелева башня летом выше на 15 см — металл расширяется.',
+  'Пингвины — единственные птицы, которые умеют плавать, но не летать.',
+  'Человек может прожить без воды около 3 дней, без еды — до 3 недель.',
+  'Первая веб-камера была установлена, чтобы следить за кофеваркой в Кембридже.'
+];
+function dayIndex(len) {
+  const now = new Date();
+  const start = new Date(now.getFullYear(), 0, 0);
+  const diff = now - start;
+    const day = Math.floor(diff / 86400000);
+  return day % len;
+}
+document.getElementById('fact').textContent = FACTS[dayIndex(FACTS.length)];
+
+/* ---------- цитата дня ---------- */
+const QUOTES = [
+  { t: 'Не важно, как медленно ты идёшь, главное — не останавливаться.', a: 'Конфуций' },
+  { t: 'Тот, кто хочет, ищет возможность. Тот, кто не хочет, ищет причину.', a: 'Сократ' },
+  { t: 'Дисциплина — это разница между тем, что ты хочешь сейчас, и тем, что хочешь больше всего.', a: 'Неизвестный' },
+  { t: 'Единственный способ делать великие дела — любить то, что делаешь.', a: 'Стив Джобс' },
+  { t: 'Успех — это сумма маленьких усилий, повторяемых день за днём.', a: 'Роберт Кольер' },
+  { t: 'Не бойся медленного прогресса, бойся остановки.', a: 'Китайская пословица' },
+  { t: 'Ты не обязан быть великим, чтобы начать. Но нужно начать, чтобы стать великим.', a: 'Зиг Зиглар' },
+  { t: 'Лучшее время посадить дерево было 20 лет назад. Следующее лучшее — сейчас.', a: 'Китайская пословица' },
+  { t: 'Сначала ты делаешь привычку, потом привычка делает тебя.', a: 'Джон Драйден' },
+  { t: 'Если ты устал — отдохни, а не сдавайся.', a: 'Неизвестный' },
+  { t: 'Величие — это не то, что ты имеешь, а то, что ты делаешь.', a: 'Неизвестный' },
+  { t: 'Каждый эксперт когда-то был новичком.', a: 'Неизвестный' },
+  { t: 'Не сравнивай себя с другими. Сравнивай с собой вчерашним.', a: 'Неизвестный' },
+  { t: 'Страх исчезает, когда начинаешь действовать.', a: 'Неизвестный' },
+  { t: 'Хорошие вещи приходят к тем, кто действует.', a: 'Неизвестный' },
+  { t: 'Ты сильнее, чем думаешь.', a: 'Неизвестный' },
+  { t: 'Никогда не поздно стать тем, кем ты мог бы быть.', a: 'Джордж Элиот' },
+  { t: 'Терпение — это дерево с горьким корнем и сладкими плодами.', a: 'Арабская пословица' },
+  { t: 'Секрет успеха в том, чтобы начать.', a: 'Марк Твен' },
+  { t: 'Не жди подходящего момента. Возьми момент и сделай его подходящим.', a: 'Неизвестный' }
+];
+function renderQuote() {
+  const q = QUOTES[dayIndex(QUOTES.length)];
+  document.getElementById('quote').innerHTML = '«' + q.t + '»<span class="author">— ' + q.a + '</span>';
+}
+renderQuote();
 
 /* ---------- режим «Не засыпать» ---------- */
 const DURATION_MIN = 10;
@@ -336,8 +502,8 @@ document.getElementById('addTimer').addEventListener('click', () => {
 
 /* ---------- service worker ---------- */
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js').then(reg => {
-    reg.update();
-  }).catch(() => {});
+  navigator.serviceWorker.register('sw.js').then(reg => reg.update()).catch(() => {});
 }
 </script>
+</body>
+</html>

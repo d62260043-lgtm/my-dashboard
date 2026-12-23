@@ -7,25 +7,60 @@
 <title>Мой дашборд</title>
 <link rel="manifest" href="manifest.json">
 <style>
-  :root { --bg:#0b0e14; --card:#151a24; --line:#2b3344; --text:#eef1f7; --dim:#8b93a7; --gold:#f5c451; --red:#ff5c5c; --green:#4ade80; }
+  :root { --bg:#0b0e14; --card:#151a24; --line:#2b3344; --text:#eef1f7; --dim:#8b93a7; --gold:#f5c451; --red:#ff5c5c; --green:#4ade80; --blue:#4ea8ff; }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,Roboto,system-ui,sans-serif; padding:16px 14px 40px; }
+  body { margin:0; color:var(--text); font-family:-apple-system,Roboto,system-ui,sans-serif;
+         background:radial-gradient(120% 55% at 50% 0%, #1b2331 0%, var(--bg) 55%) fixed; padding:16px 14px 40px; }
   .wrap { max-width:480px; margin:0 auto; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 16px; margin-bottom:12px; }
-  .time { font-size:44px; font-weight:800; text-align:center; letter-spacing:1px; }
-  .date { text-align:center; color:var(--dim); font-size:13px; margin-top:-6px; }
-  .title { font-size:13px; color:var(--dim); text-transform:uppercase; letter-spacing:.5px; margin-bottom:8px; }
-  .weather { display:flex; justify-content:space-between; align-items:center; }
-  .weather .temp { font-size:32px; font-weight:800; }
-  .weather .desc { color:var(--dim); font-size:13px; }
-  .weather .meta { color:var(--dim); font-size:12px; margin-top:4px; }
-  .deal { display:flex; gap:10px; align-items:center; padding:8px 0; border-bottom:1px solid var(--line); }
+  .title { font-size:13px; color:var(--dim); text-transform:uppercase; letter-spacing:.5px; margin-bottom:8px; display:flex; justify-content:space-between; align-items:center; }
+  .time { font-size:44px; font-weight:800; text-align:center; letter-spacing:1px; font-variant-numeric:tabular-nums; }
+  .time .sec { font-size:26px; color:var(--dim); font-weight:700; }
+  .date { text-align:center; color:var(--dim); font-size:13px; margin-top:-4px; }
+
+  /* погода */
+  .weather-main { display:flex; justify-content:space-between; align-items:center; }
+  .weather-main .temp { font-size:34px; font-weight:800; }
+  .weather-main .desc { color:var(--dim); font-size:13px; }
+  .weather-main .meta { color:var(--dim); font-size:12px; text-align:right; line-height:1.5; }
+  .hours { display:flex; gap:6px; overflow-x:auto; margin-top:12px; padding-bottom:4px; scrollbar-width:none; }
+  .hours::-webkit-scrollbar { display:none; }
+  .hour { flex:0 0 auto; min-width:56px; text-align:center; background:#11161f; border:1px solid var(--line); border-radius:12px; padding:8px 4px; font-size:12px; }
+  .hour .t { color:var(--dim); font-size:11px; }
+  .hour .ic { font-size:18px; margin:2px 0; }
+  .hour .v { font-weight:700; }
+  .days { display:flex; gap:6px; margin-top:10px; }
+  .day { flex:1; text-align:center; background:#11161f; border:1px solid var(--line); border-radius:12px; padding:8px 4px; font-size:12px; }
+  .day .n { color:var(--dim); font-size:11px; }
+  .day .ic { font-size:18px; margin:2px 0; }
+  .day .v { font-weight:700; }
+  .day .v span { color:var(--dim); font-weight:400; font-size:11px; }
+  .sun { display:flex; justify-content:space-between; margin-top:10px; font-size:12px; color:var(--dim); }
+  .sun b { color:var(--text); font-weight:600; }
+
+  /* календарь */
+  .cal { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; text-align:center; font-size:12px; }
+  .cal .hd { color:var(--dim); font-size:10px; font-weight:700; padding:2px 0; }
+  .cal .d { padding:6px 0; border-radius:8px; color:var(--dim); }
+  .cal .d.today { background:var(--gold); color:#1a1400; font-weight:800; }
+  .cal .d.month { color:var(--text); }
+
+  /* скидки */
+  .deal { display:flex; gap:10px; align-items:center; padding:8px 0; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
   .deal:last-child { border-bottom:0; }
   .deal img { width:80px; height:45px; object-fit:cover; border-radius:8px; background:#0c0f15; flex:0 0 auto; }
   .deal .name { font-size:13px; font-weight:700; line-height:1.25; }
   .deal .price { font-size:12px; color:var(--gold); font-weight:700; margin-top:2px; }
   .deal .old { color:var(--dim); text-decoration:line-through; font-weight:400; margin-left:4px; }
   .deal .disc { font-size:11px; color:var(--red); font-weight:800; margin-left:6px; }
+
+  /* заметка */
+  textarea { width:100%; min-height:70px; background:#11161f; border:1px solid var(--line); color:var(--text);
+             border-radius:12px; padding:10px 12px; font-size:13px; font-family:inherit; resize:vertical; }
+  textarea:focus { outline:none; border-color:var(--gold); }
+  .saved { font-size:11px; color:var(--green); margin-top:6px; text-align:right; min-height:14px; }
+
+  /* кнопки */
   .btn { border:0; border-radius:12px; padding:14px; font-size:15px; font-weight:800; color:#1a1400;
          background:linear-gradient(180deg,#ffd977,var(--gold)); width:100%; }
   .btn:active { transform:scale(.98); }
@@ -46,20 +81,33 @@
 <div class="wrap">
 
   <div class="card">
-    <div class="time" id="time">--:--</div>
+    <div class="time"><span id="hhmm">--:--</span><span class="sec" id="ss"></span></div>
     <div class="date" id="date"></div>
   </div>
 
   <div class="card">
     <div class="title">Погода · Ангарск</div>
-    <div class="weather" id="weather">
-      <div class="err">Загрузка...</div>
-    </div>
+    <div class="weather-main" id="weatherMain"><div class="err">Загрузка...</div></div>
+    <div class="hours" id="hours"></div>
+    <div class="days" id="days"></div>
+    <div class="sun" id="sun"></div>
   </div>
 
   <div class="card">
-    <div class="title">5 лучших скидок Steam</div>
+    <div class="title" id="calTitle">Календарь</div>
+    <div class="cal" id="cal"></div>
+  </div>
+
+  <div class="card">
+    <div class="title">Лучшие скидки Steam</div>
     <div id="deals"><div class="err">Загрузка...</div></div>
+    <button class="btn ghost hidden" id="moreDeals" style="margin-top:10px">Показать ещё 5</button>
+  </div>
+
+  <div class="card">
+    <div class="title">Заметка дня</div>
+    <textarea id="note" placeholder="Что нужно сделать / не забыть..."></textarea>
+    <div class="saved" id="saved"></div>
   </div>
 
   <div class="card">
@@ -87,63 +135,146 @@
 function tickTime() {
   const now = new Date();
   const t = now.toLocaleTimeString('ru-RU', { timeZone: 'Europe/Moscow', hour: '2-digit', minute: '2-digit' });
+  const s = now.toLocaleTimeString('ru-RU', { timeZone: 'Europe/Moscow', second: '2-digit' }).replace(/\D/g, '').padStart(2, '0');
   const d = now.toLocaleDateString('ru-RU', { timeZone: 'Europe/Moscow', weekday: 'long', day: 'numeric', month: 'long' });
-  document.getElementById('time').textContent = t;
+  document.getElementById('hhmm').textContent = t;
+  document.getElementById('ss').textContent = ':' + s;
   document.getElementById('date').textContent = d.charAt(0).toUpperCase() + d.slice(1);
 }
 tickTime();
 setInterval(tickTime, 1000);
 
-/* ---------- погода (Open-Meteo, без ключа) ---------- */
-const LAT = 52.5367, LON = 103.8889; // Ангарск
-const WMO = {
-  0:'Ясно',1:'Малооблачно',2:'Облачно',3:'Пасмурно',
-  45:'Туман',48:'Иней',
-  51:'Морось',53:'Морось',55:'Морось',
-  61:'Дождь',63:'Дождь',65:'Сильный дождь',
-  71:'Снег',73:'Снег',75:'Сильный снег',
-  77:'Снег',80:'Ливень',81:'Ливень',82:'Сильный ливень',
-  85:'Снегопад',86:'Снегопад',
-  95:'Гроза',96:'Гроза',99:'Гроза'
-};
+/* ---------- погода ---------- */
+const LAT = 52.5367, LON = 103.8889;
+const WMO = {0:'Ясно',1:'Малооблачно',2:'Облачно',3:'Пасмурно',45:'Туман',48:'Иней',
+  51:'Морось',53:'Морось',55:'Морось',61:'Дождь',63:'Дождь',65:'Сильный дождь',
+  71:'Снег',73:'Снег',75:'Сильный снег',77:'Снег',80:'Ливень',81:'Ливень',82:'Сильный ливень',
+  85:'Снегопад',86:'Снегопад',95:'Гроза',96:'Гроза',99:'Гроза'};
+const WMO_IC = {0:'☀️',1:'🌤',2:'⛅',3:'☁️',45:'🌫',48:'🌫',51:'🌦',53:'🌦',55:'🌦',61:'🌧',63:'🌧',65:'🌧',
+  71:'❄️',73:'❄️',75:'❄️',77:'❄️',80:'🌧',81:'🌧',82:'⛈',85:'🌨',86:'🌨',95:'⛈',96:'⛈',99:'⛈'};
+
 async function loadWeather() {
-  const el = document.getElementById('weather');
+  const main = document.getElementById('weatherMain');
   try {
     const r = await fetch('https://api.open-meteo.com/v1/forecast?latitude=' + LAT + '&longitude=' + LON +
-      '&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m&timezone=Europe%2FMoscow');
+      '&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,relative_humidity_2m,surface_pressure' +
+      '&hourly=temperature_2m,weather_code,relative_humidity_2m' +
+      '&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset' +
+      '&timezone=Europe%2FMoscow&forecast_days=4');
     const j = await r.json();
     const c = j.current;
-    const desc = WMO[c.weather_code] || '—';
-    el.innerHTML =
+    main.innerHTML =
       '<div><div class="temp">' + Math.round(c.temperature_2m) + '°</div>' +
-      '<div class="desc">' + desc + '</div></div>' +
-      '<div class="meta">Ощущается ' + Math.round(c.apparent_temperature) + '°<br>Ветер ' + Math.round(c.wind_speed_10m) + ' м/с</div>';
+      '<div class="desc">' + (WMO[c.weather_code] || '—') + '</div></div>' +
+      '<div class="meta">Ощущается ' + Math.round(c.apparent_temperature) + '°<br>' +
+      'Ветер ' + Math.round(c.wind_speed_10m) + ' м/с<br>' +
+      'Влажность ' + c.relative_humidity_2m + '%</div>';
+
+    // почасовой: сейчас + 3ч + 6ч + 9ч
+    const nowIdx = j.hourly.time.findIndex(t => new Date(t) >= new Date());
+    const hoursEl = document.getElementById('hours');
+    hoursEl.innerHTML = [0, 3, 6, 9].map(offset => {
+      const i = nowIdx + offset;
+      if (i >= j.hourly.time.length) return '';
+      const tm = new Date(j.hourly.time[i]);
+      const hh = String(tm.getHours()).padStart(2, '0') + ':00';
+      const code = j.hourly.weather_code[i];
+      return '<div class="hour"><div class="t">' + (offset === 0 ? 'сейчас' : hh) + '</div>' +
+        '<div class="ic">' + (WMO_IC[code] || '') + '</div>' +
+        '<div class="v">' + Math.round(j.hourly.temperature_2m[i]) + '°</div></div>';
+    }).join('');
+
+    // 3 дня (завтра..послезавтра)
+    const daysEl = document.getElementById('days');
+    const daysNames = ['вс','пн','вт','ср','чт','пт','сб'];
+    daysEl.innerHTML = j.daily.time.slice(1, 4).map((t, k) => {
+      const d = new Date(t);
+      const code = j.daily.weather_code[k + 1];
+      return '<div class="day"><div class="n">' + daysNames[d.getDay()] + '</div>' +
+        '<div class="ic">' + (WMO_IC[code] || '') + '</div>' +
+        '<div class="v">' + Math.round(j.daily.temperature_2m_max[k + 1]) + '° <span>' + Math.round(j.daily.temperature_2m_min[k + 1]) + '°</span></div></div>';
+    }).join('');
+
+    // восход/закат
+    const sr = new Date(j.daily.sunrise[0]).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+    const ss = new Date(j.daily.sunset[0]).toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+    document.getElementById('sun').innerHTML =
+      '<div>🌅 Восход <b>' + sr + '</b></div><div>🌇 Закат <b>' + ss + '</b></div>';
   } catch (e) {
-    el.innerHTML = '<div class="err">Не удалось загрузить погоду</div>';
+    main.innerHTML = '<div class="err">Не удалось загрузить погоду</div>';
   }
 }
 loadWeather();
 setInterval(loadWeather, 10 * 60 * 1000);
 
-/* ---------- скидки (deals.json из GitHub Actions) ---------- */
+/* ---------- календарь ---------- */
+function renderCalendar() {
+  const now = new Date();
+  const year = now.getFullYear(), month = now.getMonth();
+  const monthNames = ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
+  document.getElementById('calTitle').textContent = monthNames[month] + ' ' + year;
+
+  const first = new Date(year, month, 1);
+  const startDay = (first.getDay() + 6) % 7; // пн=0
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+  const todayDate = now.getDate();
+
+  let html = ['пн','вт','ср','чт','пт','сб','вс'].map(d => '<div class="hd">' + d + '</div>').join('');
+  for (let i = 0; i < startDay; i++) html += '<div class="d"></div>';
+  for (let d = 1; d <= daysInMonth; d++) {
+    const cls = d === todayDate ? 'd today' : 'd month';
+    html += '<div class="' + cls + '">' + d + '</div>';
+  }
+  document.getElementById('cal').innerHTML = html;
+}
+renderCalendar();
+
+/* ---------- скидки ---------- */
+let allDeals = [], shownDeals = 5;
 async function loadDeals() {
   const el = document.getElementById('deals');
   try {
     const r = await fetch('deals.json?_=' + Date.now(), { cache: 'no-store' });
     const j = await r.json();
-    const items = j.items || [];
-    if (!items.length) { el.innerHTML = '<div class="err">Скидок нет</div>'; return; }
-    el.innerHTML = items.map(p =>
-      '<a class="deal" href="' + p.url + '" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">' +
-      '<img src="' + p.photo + '" alt="">' +
-      '<div><div class="name">' + p.title + '</div>' +
-      '<div class="price">' + p.final + '<span class="old">' + (p.initial || '') + '</span>' +
-      '<span class="disc">−' + p.discount + '%</span></div></div></a>').join('');
+    allDeals = j.items || [];
+    if (!allDeals.length) { el.innerHTML = '<div class="err">Скидок нет</div>'; return; }
+    renderDeals();
   } catch (e) {
     el.innerHTML = '<div class="err">Не удалось загрузить скидки</div>';
   }
 }
+function renderDeals() {
+  const el = document.getElementById('deals');
+  const slice = allDeals.slice(0, shownDeals);
+  el.innerHTML = slice.map(p =>
+    '<a class="deal" href="' + p.url + '" target="_blank" rel="noopener">' +
+    '<img src="' + p.photo + '" alt="" onerror="this.style.display=\'none\'">' +
+    '<div><div class="name">' + p.title + '</div>' +
+    '<div class="price">' + p.final + '<span class="old">' + (p.initial || '') + '</span>' +
+    '<span class="disc">−' + p.discount + '%</span></div></div></a>').join('');
+  const btn = document.getElementById('moreDeals');
+  if (shownDeals < allDeals.length) btn.classList.remove('hidden');
+  else btn.classList.add('hidden');
+}
+document.getElementById('moreDeals').addEventListener('click', () => {
+  shownDeals += 5;
+  renderDeals();
+});
 loadDeals();
+
+/* ---------- заметка ---------- */
+const noteEl = document.getElementById('note');
+const savedEl = document.getElementById('saved');
+let saveTimer = null;
+noteEl.value = localStorage.getItem('dash_note') || '';
+noteEl.addEventListener('input', () => {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => {
+    localStorage.setItem('dash_note', noteEl.value);
+    savedEl.textContent = 'Сохранено';
+    setTimeout(() => savedEl.textContent = '', 1500);
+  }, 400);
+});
 
 /* ---------- режим «Не засыпать» ---------- */
 const DURATION_MIN = 10;
@@ -165,13 +296,9 @@ function beep() {
     o.start(); o.stop(beepCtx.currentTime + 0.4);
   } catch (e) {}
 }
-function vibrate() {
-  if (navigator.vibrate) navigator.vibrate([300, 150, 300, 150, 300]);
-}
+function vibrate() { if (navigator.vibrate) navigator.vibrate([300, 150, 300, 150, 300]); }
 async function requestWakeLock() {
-  try {
-    if ('wakeLock' in navigator) wakeLock = await navigator.wakeLock.request('screen');
-  } catch (e) {}
+  try { if ('wakeLock' in navigator) wakeLock = await navigator.wakeLock.request('screen'); } catch (e) {}
 }
 function startTimer() {
   endAt = Date.now() + DURATION_MIN * 60 * 1000;
@@ -185,13 +312,8 @@ function startTimer() {
 function updateTimer() {
   const left = Math.max(0, Math.ceil((endAt - Date.now()) / 1000));
   document.getElementById('timerBig').textContent = fmt(left);
-  if (left <= 0) {
-    stopTimer(true);
-    return;
-  }
-  // каждые 5 секунд — вибрация + писк
+  if (left <= 0) { stopTimer(true); return; }
   if (left % 5 === 0) { vibrate(); beep(); }
-  // последние 30 секунд — статус громче
   document.getElementById('timerStatus').textContent = left <= 30
     ? 'ВСТАВАЙ! Осталось ' + left + ' сек'
     : 'ВСТАВАЙ. Ещё ' + fmt(left) + ' — и всё.';
@@ -212,7 +334,7 @@ document.getElementById('addTimer').addEventListener('click', () => {
   updateTimer();
 });
 
-/* ---------- service worker (офлайн) ---------- */
+/* ---------- service worker ---------- */
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }

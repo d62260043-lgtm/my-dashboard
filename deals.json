@@ -1,0 +1,50 @@
+{
+ "updated": "2026-12-23T17:25:46.475Z",
+ "items": [
+  {
+   "appid": "632470",
+   "title": "Disco Elysium - The Final Cut",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/632470/capsule_616x353.jpg",
+   "final": "155 руб.",
+   "initial": "1550 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/632470/"
+  },
+  {
+   "appid": "373420",
+   "title": "Divinity: Original Sin - Enhanced Edition",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/373420/capsule_616x353.jpg",
+   "final": "69 руб.",
+   "initial": "699 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/373420/"
+  },
+  {
+   "appid": "70",
+   "title": "Half-Life",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/70/capsule_616x353.jpg",
+   "final": "89 руб.",
+   "initial": "445 руб.",
+   "discount": 80,
+   "url": "https://store.steampowered.com/app/70/"
+  },
+  {
+   "appid": "1336490",
+   "title": "Against the Storm",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1336490/capsule_616x353.jpg",
+   "final": "99 руб.",
+   "initial": "999 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/1336490/"
+  },
+  {
+   "appid": "3247030",
+   "title": "Rhell: Warped Worlds and Troubled Times",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/3247030/capsule_616x353.jpg",
+   "final": "357 руб.",
+   "initial": "550 руб.",
+   "discount": 35,
+   "url": "https://store.steampowered.com/app/3247030/"
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-const CACHE = 'dash-v1';
+const CACHE = 'dash-v2';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', e => {

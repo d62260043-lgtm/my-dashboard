@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:25:23.374Z",
+ "updated": "2026-12-23T18:26:53.514Z",
  "items": [
   {
    "appid": "632470",
@@ -45,6 +45,124 @@
    "initial": "550 руб.",
    "discount": 35,
    "url": "https://store.steampowered.com/app/3247030/"
+  },
+  {
+   "appid": "220",
+   "title": "Half-Life 2",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/220/capsule_616x353.jpg",
+   "final": "89 руб.",
+   "initial": "445 руб.",
+   "discount": 80,
+   "url": "https://store.steampowered.com/app/220/"
+  },
+  {
+   "appid": "390290",
+   "title": "Bulb Boy",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/390290/capsule_616x353.jpg",
+   "final": "35 руб.",
+   "initial": "350 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/390290/"
+  },
+  {
+   "appid": "620",
+   "title": "Portal 2",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/620/capsule_616x353.jpg",
+   "final": "89 руб.",
+   "initial": "445 руб.",
+   "discount": 80,
+   "url": "https://store.steampowered.com/app/620/"
+  },
+  {
+   "appid": "1388770",
+   "title": "Cruelty Squad",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1388770/capsule_616x353.jpg",
+   "final": "43 руб.",
+   "initial": "435 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/1388770/"
+  },
+  {
+   "appid": "40800",
+   "title": "Super Meat Boy",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/40800/capsule_616x353.jpg",
+   "final": "23 руб.",
+   "initial": "299 руб.",
+   "discount": 92,
+   "url": "https://store.steampowered.com/app/40800/"
+  },
+  {
+   "appid": "809230",
+   "title": "Unity of Command II",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/809230/capsule_616x353.jpg",
+   "final": "110 руб.",
+   "initial": "1100 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/809230/"
+  },
+  {
+   "appid": "773740",
+   "title": "Overpass",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
+   "final": "275 руб.",
+   "initial": "550 руб.",
+   "discount": 50,
+   "url": "https://store.steampowered.com/app/773740/"
+  },
+  {
+   "appid": "1364100",
+   "title": "Lacuna  A Sci-Fi Noir Adventure",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1364100/capsule_616x353.jpg",
+   "final": "55 руб.",
+   "initial": "558 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/1364100/"
+  },
+  {
+   "appid": "600130",
+   "title": "Valfaris",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/600130/capsule_616x353.jpg",
+   "final": "46 руб.",
+   "initial": "465 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/600130/"
+  }
+ ],
+ "top_sales": [
+  {
+   "appid": 2406770,
+   "title": "Bodycam",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/capsule_616x353.jpg",
+   "final": "900 руб.",
+   "url": "https://store.steampowered.com/app/2406770/"
+  },
+  {
+   "appid": 5246700,
+   "title": "Defilade",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/capsule_616x353.jpg",
+   "final": "845,93 руб.",
+   "url": "https://store.steampowered.com/app/5246700/"
+  },
+  {
+   "appid": 54029,
+   "title": "прайм-статус",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
+   "final": "—",
+   "url": "https://store.steampowered.com/app/54029/"
+  },
+  {
+   "appid": 1086940,
+   "title": "Baldur's Gate 3",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
+   "final": "1299 руб.",
+   "url": "https://store.steampowered.com/app/1086940/"
+  },
+  {
+   "appid": 252490,
+   "title": "Rust",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
+   "final": "849,50 руб.",
+   "url": "https://store.steampowered.com/app/252490/"
   }
  ]
 }

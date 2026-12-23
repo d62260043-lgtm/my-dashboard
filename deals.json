@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:39:45.994Z",
+ "updated": "2026-12-23T22:40:05.488Z",
  "items": [
   {
    "appid": "632470",
@@ -137,13 +137,6 @@
    "url": "https://store.steampowered.com/app/2406770/"
   },
   {
-   "appid": 5246700,
-   "title": "Defilade",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/capsule_616x353.jpg",
-   "final": "845,93 руб.",
-   "url": "https://store.steampowered.com/app/5246700/"
-  },
-  {
    "appid": 54029,
    "title": "прайм-статус",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
@@ -151,18 +144,25 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
+   "appid": 5246700,
+   "title": "Defilade",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/capsule_616x353.jpg",
+   "final": "845,93 руб.",
+   "url": "https://store.steampowered.com/app/5246700/"
+  },
+  {
+   "appid": 72176,
+   "title": "Atomic Heart - Ultimate Edition",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/72176/capsule_616x353.jpg",
+   "final": "—",
+   "url": "https://store.steampowered.com/app/72176/"
+  },
+  {
    "appid": 1086940,
    "title": "Baldur's Gate 3",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
    "final": "1299 руб.",
    "url": "https://store.steampowered.com/app/1086940/"
-  },
-  {
-   "appid": 252490,
-   "title": "Rust",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
-   "final": "849,50 руб.",
-   "url": "https://store.steampowered.com/app/252490/"
   }
  ]
 }

@@ -35,7 +35,10 @@ jobs:
           git add deals.json
           if ! git diff --cached --quiet; then
             git commit -m "deals: $(date -u +%FT%TZ)"
-            git pull --rebase origin main
+            git fetch origin main
+            git reset --soft origin/main
+            git add deals.json
+            git commit -m "deals: $(date -u +%FT%TZ)" || true
             git push origin HEAD:main
           else
             echo "no changes"

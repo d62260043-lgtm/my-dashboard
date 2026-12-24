@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:02:20.936Z",
+ "updated": "2026-12-24T11:14:35.269Z",
  "items": [
   {
    "appid": "632470",
@@ -92,15 +92,6 @@
    "url": "https://store.steampowered.com/app/40800/"
   },
   {
-   "appid": "809230",
-   "title": "Unity of Command II",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/809230/capsule_616x353.jpg",
-   "final": "110 руб.",
-   "initial": "1100 руб.",
-   "discount": 90,
-   "url": "https://store.steampowered.com/app/809230/"
-  },
-  {
    "appid": "773740",
    "title": "Overpass",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
@@ -108,6 +99,15 @@
    "initial": "550 руб.",
    "discount": 50,
    "url": "https://store.steampowered.com/app/773740/"
+  },
+  {
+   "appid": "809230",
+   "title": "Unity of Command II",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/809230/capsule_616x353.jpg",
+   "final": "110 руб.",
+   "initial": "1100 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/809230/"
   },
   {
    "appid": "1364100",
@@ -126,6 +126,15 @@
    "initial": "465 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/600130/"
+  },
+  {
+   "appid": "418240",
+   "title": "Shadow Tactics: Blades of the Shogun",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/418240/capsule_616x353.jpg",
+   "final": "150 руб.",
+   "initial": "1500 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/418240/"
   }
  ],
  "top_sales": [
@@ -151,18 +160,18 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
-   "appid": 1245620,
-   "title": "ELDEN RING",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
-   "final": "2339 руб.",
-   "url": "https://store.steampowered.com/app/1245620/"
+   "appid": 252490,
+   "title": "Rust",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
+   "final": "849,50 руб.",
+   "url": "https://store.steampowered.com/app/252490/"
   },
   {
-   "appid": 72176,
-   "title": "Atomic Heart - Ultimate Edition",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/72176/capsule_616x353.jpg",
-   "final": "—",
-   "url": "https://store.steampowered.com/app/72176/"
+   "appid": 668580,
+   "title": "Atomic Heart",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/668580/capsule_616x353.jpg",
+   "final": "499 руб.",
+   "url": "https://store.steampowered.com/app/668580/"
   }
  ]
 }

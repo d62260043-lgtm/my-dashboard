@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:37:57.901Z",
+ "updated": "2026-12-25T23:45:18.706Z",
  "items": [
   {
    "appid": "632470",
@@ -139,6 +139,13 @@
  ],
  "top_sales": [
   {
+   "appid": 252490,
+   "title": "Rust",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
+   "final": "849,50 руб.",
+   "url": "https://store.steampowered.com/app/252490/"
+  },
+  {
    "appid": 2406770,
    "title": "Bodycam",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/capsule_616x353.jpg",
@@ -153,25 +160,18 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
+   "appid": 2183900,
+   "title": "Warhammer 40,000: Space Marine 2",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2183900/capsule_616x353.jpg",
+   "final": "767 руб.",
+   "url": "https://store.steampowered.com/app/2183900/"
+  },
+  {
    "appid": 5246700,
    "title": "Defilade",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/capsule_616x353.jpg",
    "final": "845,93 руб.",
    "url": "https://store.steampowered.com/app/5246700/"
-  },
-  {
-   "appid": 1245620,
-   "title": "ELDEN RING",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
-   "final": "2339 руб.",
-   "url": "https://store.steampowered.com/app/1245620/"
-  },
-  {
-   "appid": 252490,
-   "title": "Rust",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
-   "final": "849,50 руб.",
-   "url": "https://store.steampowered.com/app/252490/"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:02:07.201Z",
+ "updated": "2026-12-25T13:16:31.455Z",
  "items": [
   {
    "appid": "632470",
@@ -92,15 +92,6 @@
    "url": "https://store.steampowered.com/app/40800/"
   },
   {
-   "appid": "773740",
-   "title": "Overpass",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
-   "final": "275 руб.",
-   "initial": "550 руб.",
-   "discount": 50,
-   "url": "https://store.steampowered.com/app/773740/"
-  },
-  {
    "appid": "809230",
    "title": "Unity of Command II",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/809230/capsule_616x353.jpg",
@@ -135,6 +126,15 @@
    "initial": "1500 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/418240/"
+  },
+  {
+   "appid": "4560",
+   "title": "Company of Heroes",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4560/capsule_616x353.jpg",
+   "final": "299 руб.",
+   "initial": "1499 руб.",
+   "discount": 80,
+   "url": "https://store.steampowered.com/app/4560/"
   }
  ],
  "top_sales": [
@@ -146,20 +146,6 @@
    "url": "https://store.steampowered.com/app/2406770/"
   },
   {
-   "appid": 5246700,
-   "title": "Defilade",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/capsule_616x353.jpg",
-   "final": "845,93 руб.",
-   "url": "https://store.steampowered.com/app/5246700/"
-  },
-  {
-   "appid": 1086940,
-   "title": "Baldur's Gate 3",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
-   "final": "1299 руб.",
-   "url": "https://store.steampowered.com/app/1086940/"
-  },
-  {
    "appid": 54029,
    "title": "прайм-статус",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
@@ -167,11 +153,25 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
-   "appid": 1326470,
-   "title": "Sons Of The Forest",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1326470/capsule_616x353.jpg",
-   "final": "297 руб.",
-   "url": "https://store.steampowered.com/app/1326470/"
+   "appid": 1245620,
+   "title": "ELDEN RING",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
+   "final": "2339 руб.",
+   "url": "https://store.steampowered.com/app/1245620/"
+  },
+  {
+   "appid": 5246700,
+   "title": "Defilade",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/capsule_616x353.jpg",
+   "final": "845,93 руб.",
+   "url": "https://store.steampowered.com/app/5246700/"
+  },
+  {
+   "appid": 252490,
+   "title": "Rust",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
+   "final": "849,50 руб.",
+   "url": "https://store.steampowered.com/app/252490/"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:16:31.455Z",
+ "updated": "2026-12-25T19:37:16.948Z",
  "items": [
   {
    "appid": "632470",
@@ -54,6 +54,15 @@
    "initial": "445 руб.",
    "discount": 80,
    "url": "https://store.steampowered.com/app/220/"
+  },
+  {
+   "appid": "773740",
+   "title": "Overpass",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
+   "final": "275 руб.",
+   "initial": "550 руб.",
+   "discount": 50,
+   "url": "https://store.steampowered.com/app/773740/"
   },
   {
    "appid": "390290",
@@ -126,15 +135,6 @@
    "initial": "1500 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/418240/"
-  },
-  {
-   "appid": "4560",
-   "title": "Company of Heroes",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4560/capsule_616x353.jpg",
-   "final": "299 руб.",
-   "initial": "1499 руб.",
-   "discount": 80,
-   "url": "https://store.steampowered.com/app/4560/"
   }
  ],
  "top_sales": [
@@ -153,18 +153,18 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
-   "appid": 1245620,
-   "title": "ELDEN RING",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
-   "final": "2339 руб.",
-   "url": "https://store.steampowered.com/app/1245620/"
-  },
-  {
    "appid": 5246700,
    "title": "Defilade",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/capsule_616x353.jpg",
    "final": "845,93 руб.",
    "url": "https://store.steampowered.com/app/5246700/"
+  },
+  {
+   "appid": 1245620,
+   "title": "ELDEN RING",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
+   "final": "2339 руб.",
+   "url": "https://store.steampowered.com/app/1245620/"
   },
   {
    "appid": 252490,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:28:14.824Z",
+ "updated": "2026-12-26T21:30:09.558Z",
  "items": [
   {
    "appid": "632470",
@@ -110,6 +110,15 @@
    "url": "https://store.steampowered.com/app/809230/"
   },
   {
+   "appid": "1458300",
+   "title": "The Gap",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
+   "final": "200 руб.",
+   "initial": "1000 руб.",
+   "discount": 80,
+   "url": "https://store.steampowered.com/app/1458300/"
+  },
+  {
    "appid": "1364100",
    "title": "Lacuna  A Sci-Fi Noir Adventure",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1364100/capsule_616x353.jpg",
@@ -139,11 +148,11 @@
  ],
  "top_sales": [
   {
-   "appid": 4490930,
-   "title": "Escape from Tarkov: TarCoin Ingame Currency",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4490930/capsule_616x353.jpg",
-   "final": "299 руб.",
-   "url": "https://store.steampowered.com/app/4490930/"
+   "appid": 2406770,
+   "title": "Bodycam",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/capsule_616x353.jpg",
+   "final": "900 руб.",
+   "url": "https://store.steampowered.com/app/2406770/"
   },
   {
    "appid": 4490930,

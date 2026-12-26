@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:45:52.173Z",
+ "updated": "2026-12-26T04:59:24.526Z",
  "items": [
   {
    "appid": "632470",
@@ -38,6 +38,15 @@
    "url": "https://store.steampowered.com/app/1336490/"
   },
   {
+   "appid": "773740",
+   "title": "Overpass",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
+   "final": "275 руб.",
+   "initial": "550 руб.",
+   "discount": 50,
+   "url": "https://store.steampowered.com/app/773740/"
+  },
+  {
    "appid": "3247030",
    "title": "Rhell: Warped Worlds and Troubled Times",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/3247030/capsule_616x353.jpg",
@@ -54,15 +63,6 @@
    "initial": "445 руб.",
    "discount": 80,
    "url": "https://store.steampowered.com/app/220/"
-  },
-  {
-   "appid": "773740",
-   "title": "Overpass",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
-   "final": "275 руб.",
-   "initial": "550 руб.",
-   "discount": 50,
-   "url": "https://store.steampowered.com/app/773740/"
   },
   {
    "appid": "390290",
@@ -110,6 +110,15 @@
    "url": "https://store.steampowered.com/app/809230/"
   },
   {
+   "appid": "1458300",
+   "title": "The Gap",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
+   "final": "200 руб.",
+   "initial": "1000 руб.",
+   "discount": 80,
+   "url": "https://store.steampowered.com/app/1458300/"
+  },
+  {
    "appid": "1364100",
    "title": "Lacuna  A Sci-Fi Noir Adventure",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1364100/capsule_616x353.jpg",
@@ -153,6 +162,13 @@
    "url": "https://store.steampowered.com/app/2406770/"
   },
   {
+   "appid": 1245620,
+   "title": "ELDEN RING",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
+   "final": "2339 руб.",
+   "url": "https://store.steampowered.com/app/1245620/"
+  },
+  {
    "appid": 54029,
    "title": "прайм-статус",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
@@ -160,18 +176,11 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
-   "appid": 2183900,
-   "title": "Warhammer 40,000: Space Marine 2",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2183900/capsule_616x353.jpg",
-   "final": "767 руб.",
-   "url": "https://store.steampowered.com/app/2183900/"
-  },
-  {
-   "appid": 5246700,
-   "title": "Defilade",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/capsule_616x353.jpg",
-   "final": "845,93 руб.",
-   "url": "https://store.steampowered.com/app/5246700/"
+   "appid": 72176,
+   "title": "Atomic Heart - Ultimate Edition",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/72176/capsule_616x353.jpg",
+   "final": "—",
+   "url": "https://store.steampowered.com/app/72176/"
   }
  ]
 }

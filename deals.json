@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:00:00.426Z",
+ "updated": "2026-12-26T11:35:37.190Z",
  "items": [
   {
    "appid": "632470",
@@ -148,25 +148,11 @@
  ],
  "top_sales": [
   {
-   "appid": 252490,
-   "title": "Rust",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
-   "final": "849,50 руб.",
-   "url": "https://store.steampowered.com/app/252490/"
-  },
-  {
    "appid": 2406770,
    "title": "Bodycam",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/capsule_616x353.jpg",
    "final": "900 руб.",
    "url": "https://store.steampowered.com/app/2406770/"
-  },
-  {
-   "appid": 1245620,
-   "title": "ELDEN RING",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
-   "final": "2339 руб.",
-   "url": "https://store.steampowered.com/app/1245620/"
   },
   {
    "appid": 54029,
@@ -176,11 +162,25 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
-   "appid": 72176,
-   "title": "Atomic Heart - Ultimate Edition",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/72176/capsule_616x353.jpg",
-   "final": "—",
-   "url": "https://store.steampowered.com/app/72176/"
+   "appid": 252490,
+   "title": "Rust",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
+   "final": "849,50 руб.",
+   "url": "https://store.steampowered.com/app/252490/"
+  },
+  {
+   "appid": 1245620,
+   "title": "ELDEN RING",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
+   "final": "2339 руб.",
+   "url": "https://store.steampowered.com/app/1245620/"
+  },
+  {
+   "appid": 1086940,
+   "title": "Baldur's Gate 3",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
+   "final": "1299 руб.",
+   "url": "https://store.steampowered.com/app/1086940/"
   }
  ]
 }

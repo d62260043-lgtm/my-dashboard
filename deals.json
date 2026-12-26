@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:36:13.808Z",
+ "updated": "2026-12-26T17:28:02.650Z",
  "items": [
   {
    "appid": "632470",
@@ -110,15 +110,6 @@
    "url": "https://store.steampowered.com/app/809230/"
   },
   {
-   "appid": "1458300",
-   "title": "The Gap",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
-   "final": "200 руб.",
-   "initial": "1000 руб.",
-   "discount": 80,
-   "url": "https://store.steampowered.com/app/1458300/"
-  },
-  {
    "appid": "1364100",
    "title": "Lacuna  A Sci-Fi Noir Adventure",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1364100/capsule_616x353.jpg",
@@ -148,39 +139,39 @@
  ],
  "top_sales": [
   {
-   "appid": 2406770,
-   "title": "Bodycam",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/capsule_616x353.jpg",
-   "final": "900 руб.",
-   "url": "https://store.steampowered.com/app/2406770/"
+   "appid": 4490930,
+   "title": "Escape from Tarkov: TarCoin Ingame Currency",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4490930/capsule_616x353.jpg",
+   "final": "299 руб.",
+   "url": "https://store.steampowered.com/app/4490930/"
   },
   {
-   "appid": 54029,
-   "title": "прайм-статус",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
-   "final": "—",
-   "url": "https://store.steampowered.com/app/54029/"
+   "appid": 4490930,
+   "title": "Escape from Tarkov: TarCoin Ingame Currency",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4490930/capsule_616x353.jpg",
+   "final": "299 руб.",
+   "url": "https://store.steampowered.com/app/4490930/"
   },
   {
-   "appid": 252490,
-   "title": "Rust",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
-   "final": "849,50 руб.",
-   "url": "https://store.steampowered.com/app/252490/"
+   "appid": 4490930,
+   "title": "Escape from Tarkov: TarCoin Ingame Currency",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4490930/capsule_616x353.jpg",
+   "final": "299 руб.",
+   "url": "https://store.steampowered.com/app/4490930/"
   },
   {
-   "appid": 1245620,
-   "title": "ELDEN RING",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
-   "final": "2339 руб.",
-   "url": "https://store.steampowered.com/app/1245620/"
+   "appid": 4490930,
+   "title": "Escape from Tarkov: TarCoin Ingame Currency",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4490930/capsule_616x353.jpg",
+   "final": "299 руб.",
+   "url": "https://store.steampowered.com/app/4490930/"
   },
   {
-   "appid": 1086940,
-   "title": "Baldur's Gate 3",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
-   "final": "1299 руб.",
-   "url": "https://store.steampowered.com/app/1086940/"
+   "appid": 4490930,
+   "title": "Escape from Tarkov: TarCoin Ingame Currency",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4490930/capsule_616x353.jpg",
+   "final": "299 руб.",
+   "url": "https://store.steampowered.com/app/4490930/"
   }
  ]
 }

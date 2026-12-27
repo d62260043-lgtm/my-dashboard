@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:16:21.069Z",
+ "updated": "2026-12-27T08:24:40.212Z",
  "items": [
   {
    "appid": "632470",
@@ -20,6 +20,15 @@
    "url": "https://store.steampowered.com/app/373420/"
   },
   {
+   "appid": "773740",
+   "title": "Overpass",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
+   "final": "275 руб.",
+   "initial": "550 руб.",
+   "discount": 50,
+   "url": "https://store.steampowered.com/app/773740/"
+  },
+  {
    "appid": "70",
    "title": "Half-Life",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/70/capsule_616x353.jpg",
@@ -36,15 +45,6 @@
    "initial": "999 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/1336490/"
-  },
-  {
-   "appid": "773740",
-   "title": "Overpass",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
-   "final": "275 руб.",
-   "initial": "550 руб.",
-   "discount": 50,
-   "url": "https://store.steampowered.com/app/773740/"
   },
   {
    "appid": "3247030",

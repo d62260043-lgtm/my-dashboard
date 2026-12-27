@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:25:13.924Z",
+ "updated": "2026-12-27T15:55:54.164Z",
  "items": [
   {
    "appid": "632470",
@@ -18,15 +18,6 @@
    "initial": "699 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/373420/"
-  },
-  {
-   "appid": "773740",
-   "title": "Overpass",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/773740/capsule_616x353.jpg",
-   "final": "275 руб.",
-   "initial": "550 руб.",
-   "discount": 50,
-   "url": "https://store.steampowered.com/app/773740/"
   },
   {
    "appid": "70",
@@ -63,6 +54,15 @@
    "initial": "445 руб.",
    "discount": 80,
    "url": "https://store.steampowered.com/app/220/"
+  },
+  {
+   "appid": "1250760",
+   "title": "Far Away",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1250760/capsule_616x353.jpg",
+   "final": "220 руб.",
+   "initial": "490 руб.",
+   "discount": 55,
+   "url": "https://store.steampowered.com/app/1250760/"
   },
   {
    "appid": "390290",
@@ -146,11 +146,11 @@
    "url": "https://store.steampowered.com/app/2406770/"
   },
   {
-   "appid": 4490930,
-   "title": "Escape from Tarkov: TarCoin Ingame Currency",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4490930/capsule_616x353.jpg",
-   "final": "299 руб.",
-   "url": "https://store.steampowered.com/app/4490930/"
+   "appid": 54029,
+   "title": "прайм-статус",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
+   "final": "—",
+   "url": "https://store.steampowered.com/app/54029/"
   },
   {
    "appid": 4490930,

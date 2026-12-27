@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:56:19.984Z",
+ "updated": "2026-12-27T20:28:25.183Z",
  "items": [
   {
    "appid": "632470",
@@ -101,6 +101,15 @@
    "url": "https://store.steampowered.com/app/40800/"
   },
   {
+   "appid": "1458300",
+   "title": "The Gap",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
+   "final": "200 руб.",
+   "initial": "1000 руб.",
+   "discount": 80,
+   "url": "https://store.steampowered.com/app/1458300/"
+  },
+  {
    "appid": "809230",
    "title": "Unity of Command II",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/809230/capsule_616x353.jpg",
@@ -153,18 +162,18 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
-   "appid": 4490930,
-   "title": "Escape from Tarkov: TarCoin Ingame Currency",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4490930/capsule_616x353.jpg",
-   "final": "299 руб.",
-   "url": "https://store.steampowered.com/app/4490930/"
+   "appid": 5246700,
+   "title": "Defilade",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/capsule_616x353.jpg",
+   "final": "845,93 руб.",
+   "url": "https://store.steampowered.com/app/5246700/"
   },
   {
-   "appid": 4490930,
-   "title": "Escape from Tarkov: TarCoin Ingame Currency",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4490930/capsule_616x353.jpg",
-   "final": "299 руб.",
-   "url": "https://store.steampowered.com/app/4490930/"
+   "appid": 252490,
+   "title": "Rust",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
+   "final": "849,50 руб.",
+   "url": "https://store.steampowered.com/app/252490/"
   },
   {
    "appid": 4490930,

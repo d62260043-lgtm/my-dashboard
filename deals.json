@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:30:43.922Z",
+ "updated": "2026-12-27T01:16:13.914Z",
  "items": [
   {
    "appid": "632470",
@@ -108,15 +108,6 @@
    "initial": "1100 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/809230/"
-  },
-  {
-   "appid": "1458300",
-   "title": "The Gap",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
-   "final": "200 руб.",
-   "initial": "1000 руб.",
-   "discount": 80,
-   "url": "https://store.steampowered.com/app/1458300/"
   },
   {
    "appid": "1364100",

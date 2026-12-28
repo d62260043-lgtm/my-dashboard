@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:29:08.540Z",
+ "updated": "2026-12-28T00:43:57.855Z",
  "items": [
   {
    "appid": "632470",
@@ -101,15 +101,6 @@
    "url": "https://store.steampowered.com/app/40800/"
   },
   {
-   "appid": "1458300",
-   "title": "The Gap",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
-   "final": "200 руб.",
-   "initial": "1000 руб.",
-   "discount": 80,
-   "url": "https://store.steampowered.com/app/1458300/"
-  },
-  {
    "appid": "809230",
    "title": "Unity of Command II",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/809230/capsule_616x353.jpg",
@@ -148,6 +139,20 @@
  ],
  "top_sales": [
   {
+   "appid": 252490,
+   "title": "Rust",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
+   "final": "849,50 руб.",
+   "url": "https://store.steampowered.com/app/252490/"
+  },
+  {
+   "appid": 251570,
+   "title": "7 Days to Die",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/251570/capsule_616x353.jpg",
+   "final": "825 руб.",
+   "url": "https://store.steampowered.com/app/251570/"
+  },
+  {
    "appid": 2406770,
    "title": "Bodycam",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/capsule_616x353.jpg",
@@ -160,20 +165,6 @@
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
    "final": "—",
    "url": "https://store.steampowered.com/app/54029/"
-  },
-  {
-   "appid": 5246700,
-   "title": "Defilade",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/capsule_616x353.jpg",
-   "final": "845,93 руб.",
-   "url": "https://store.steampowered.com/app/5246700/"
-  },
-  {
-   "appid": 252490,
-   "title": "Rust",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
-   "final": "849,50 руб.",
-   "url": "https://store.steampowered.com/app/252490/"
   },
   {
    "appid": 4490930,

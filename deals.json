@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:44:29.884Z",
+ "updated": "2026-12-28T07:49:55.873Z",
  "items": [
   {
    "appid": "632470",
@@ -54,15 +54,6 @@
    "initial": "445 руб.",
    "discount": 80,
    "url": "https://store.steampowered.com/app/220/"
-  },
-  {
-   "appid": "1250760",
-   "title": "Far Away",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1250760/capsule_616x353.jpg",
-   "final": "220 руб.",
-   "initial": "490 руб.",
-   "discount": 55,
-   "url": "https://store.steampowered.com/app/1250760/"
   },
   {
    "appid": "390290",
@@ -135,23 +126,18 @@
    "initial": "1500 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/418240/"
+  },
+  {
+   "appid": "4560",
+   "title": "Company of Heroes",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4560/capsule_616x353.jpg",
+   "final": "299 руб.",
+   "initial": "1499 руб.",
+   "discount": 80,
+   "url": "https://store.steampowered.com/app/4560/"
   }
  ],
  "top_sales": [
-  {
-   "appid": 252490,
-   "title": "Rust",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
-   "final": "849,50 руб.",
-   "url": "https://store.steampowered.com/app/252490/"
-  },
-  {
-   "appid": 251570,
-   "title": "7 Days to Die",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/251570/capsule_616x353.jpg",
-   "final": "825 руб.",
-   "url": "https://store.steampowered.com/app/251570/"
-  },
   {
    "appid": 2406770,
    "title": "Bodycam",
@@ -165,6 +151,20 @@
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
    "final": "—",
    "url": "https://store.steampowered.com/app/54029/"
+  },
+  {
+   "appid": 252490,
+   "title": "Rust",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
+   "final": "849,50 руб.",
+   "url": "https://store.steampowered.com/app/252490/"
+  },
+  {
+   "appid": 4490930,
+   "title": "Escape from Tarkov: TarCoin Ingame Currency",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/4490930/capsule_616x353.jpg",
+   "final": "299 руб.",
+   "url": "https://store.steampowered.com/app/4490930/"
   },
   {
    "appid": 4490930,

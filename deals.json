@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:43:08.545Z",
+ "updated": "2026-12-29T02:14:03.696Z",
  "items": [
   {
    "appid": "632470",
@@ -146,6 +146,13 @@
    "url": "https://store.steampowered.com/app/2406770/"
   },
   {
+   "appid": 1304930,
+   "title": "The Outlast Trials",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1304930/capsule_616x353.jpg",
+   "final": "390 руб.",
+   "url": "https://store.steampowered.com/app/1304930/"
+  },
+  {
    "appid": 54029,
    "title": "прайм-статус",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
@@ -153,25 +160,18 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
-   "appid": 252490,
-   "title": "Rust",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
-   "final": "849,50 руб.",
-   "url": "https://store.steampowered.com/app/252490/"
+   "appid": 251570,
+   "title": "7 Days to Die",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/251570/capsule_616x353.jpg",
+   "final": "825 руб.",
+   "url": "https://store.steampowered.com/app/251570/"
   },
   {
-   "appid": 1086940,
-   "title": "Baldur's Gate 3",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
-   "final": "1299 руб.",
-   "url": "https://store.steampowered.com/app/1086940/"
-  },
-  {
-   "appid": 5246700,
-   "title": "Defilade",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/5246700/capsule_616x353.jpg",
-   "final": "845,93 руб.",
-   "url": "https://store.steampowered.com/app/5246700/"
+   "appid": 1245620,
+   "title": "ELDEN RING",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
+   "final": "2339 руб.",
+   "url": "https://store.steampowered.com/app/1245620/"
   }
  ]
 }

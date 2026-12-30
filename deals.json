@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:52:39.282Z",
+ "updated": "2026-12-30T21:53:01.322Z",
  "items": [
   {
    "appid": "1154030",
@@ -139,13 +139,6 @@
  ],
  "top_sales": [
   {
-   "appid": 54029,
-   "title": "прайм-статус",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
-   "final": "—",
-   "url": "https://store.steampowered.com/app/54029/"
-  },
-  {
    "appid": 2406770,
    "title": "Bodycam",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/capsule_616x353.jpg",
@@ -153,11 +146,18 @@
    "url": "https://store.steampowered.com/app/2406770/"
   },
   {
-   "appid": 1245620,
-   "title": "ELDEN RING",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
-   "final": "2339 руб.",
-   "url": "https://store.steampowered.com/app/1245620/"
+   "appid": 54029,
+   "title": "прайм-статус",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
+   "final": "—",
+   "url": "https://store.steampowered.com/app/54029/"
+  },
+  {
+   "appid": 1086940,
+   "title": "Baldur's Gate 3",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
+   "final": "1299 руб.",
+   "url": "https://store.steampowered.com/app/1086940/"
   },
   {
    "appid": 252490,
@@ -167,11 +167,11 @@
    "url": "https://store.steampowered.com/app/252490/"
   },
   {
-   "appid": 1086940,
-   "title": "Baldur's Gate 3",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
-   "final": "1299 руб.",
-   "url": "https://store.steampowered.com/app/1086940/"
+   "appid": 2183900,
+   "title": "Warhammer 40,000: Space Marine 2",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2183900/capsule_616x353.jpg",
+   "final": "767 руб.",
+   "url": "https://store.steampowered.com/app/2183900/"
   }
  ]
 }

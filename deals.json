@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:37:13.410Z",
+ "updated": "2026-12-30T00:13:31.864Z",
  "items": [
   {
    "appid": "632470",
@@ -160,18 +160,18 @@
    "url": "https://store.steampowered.com/app/1245620/"
   },
   {
-   "appid": 252490,
-   "title": "Rust",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
-   "final": "849,50 руб.",
-   "url": "https://store.steampowered.com/app/252490/"
-  },
-  {
    "appid": 1086940,
    "title": "Baldur's Gate 3",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
    "final": "1299 руб.",
    "url": "https://store.steampowered.com/app/1086940/"
+  },
+  {
+   "appid": 668580,
+   "title": "Atomic Heart",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/668580/capsule_616x353.jpg",
+   "final": "499 руб.",
+   "url": "https://store.steampowered.com/app/668580/"
   }
  ]
 }

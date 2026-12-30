@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:42:37.064Z",
+ "updated": "2026-12-30T15:52:07.357Z",
  "items": [
   {
    "appid": "1154030",
@@ -139,13 +139,6 @@
  ],
  "top_sales": [
   {
-   "appid": 2406770,
-   "title": "Bodycam",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/capsule_616x353.jpg",
-   "final": "900 руб.",
-   "url": "https://store.steampowered.com/app/2406770/"
-  },
-  {
    "appid": 54029,
    "title": "прайм-статус",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
@@ -153,11 +146,11 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
-   "appid": 3932890,
-   "title": "Escape from Tarkov",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/3932890/capsule_616x353.jpg",
-   "final": "1350 руб.",
-   "url": "https://store.steampowered.com/app/3932890/"
+   "appid": 2406770,
+   "title": "Bodycam",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/capsule_616x353.jpg",
+   "final": "900 руб.",
+   "url": "https://store.steampowered.com/app/2406770/"
   },
   {
    "appid": 1245620,
@@ -165,6 +158,13 @@
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
    "final": "2339 руб.",
    "url": "https://store.steampowered.com/app/1245620/"
+  },
+  {
+   "appid": 252490,
+   "title": "Rust",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
+   "final": "849,50 руб.",
+   "url": "https://store.steampowered.com/app/252490/"
   },
   {
    "appid": 1086940,

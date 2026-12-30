@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-30T00:14:06.012Z",
+ "updated": "2026-12-30T07:41:33.504Z",
  "items": [
+  {
+   "appid": "1154030",
+   "title": "Titan Quest II",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1154030/capsule_616x353.jpg",
+   "final": "1319 руб.",
+   "initial": "1999 руб.",
+   "discount": 34,
+   "url": "https://store.steampowered.com/app/1154030/"
+  },
   {
    "appid": "632470",
    "title": "Disco Elysium - The Final Cut",
@@ -126,15 +135,6 @@
    "initial": "465 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/600130/"
-  },
-  {
-   "appid": "418240",
-   "title": "Shadow Tactics: Blades of the Shogun",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/418240/capsule_616x353.jpg",
-   "final": "150 руб.",
-   "initial": "1500 руб.",
-   "discount": 90,
-   "url": "https://store.steampowered.com/app/418240/"
   }
  ],
  "top_sales": [
@@ -153,6 +153,13 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
+   "appid": 3932890,
+   "title": "Escape from Tarkov",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/3932890/capsule_616x353.jpg",
+   "final": "1350 руб.",
+   "url": "https://store.steampowered.com/app/3932890/"
+  },
+  {
    "appid": 1245620,
    "title": "ELDEN RING",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
@@ -165,13 +172,6 @@
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
    "final": "1299 руб.",
    "url": "https://store.steampowered.com/app/1086940/"
-  },
-  {
-   "appid": 668580,
-   "title": "Atomic Heart",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/668580/capsule_616x353.jpg",
-   "final": "499 руб.",
-   "url": "https://store.steampowered.com/app/668580/"
   }
  ]
 }

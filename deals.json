@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:16:35.460Z",
+ "updated": "2026-12-31T10:21:01.110Z",
  "items": [
   {
    "appid": "1154030",
@@ -153,13 +153,6 @@
    "url": "https://store.steampowered.com/app/54029/"
   },
   {
-   "appid": 1086940,
-   "title": "Baldur's Gate 3",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
-   "final": "1299 руб.",
-   "url": "https://store.steampowered.com/app/1086940/"
-  },
-  {
    "appid": 1245620,
    "title": "ELDEN RING",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
@@ -167,11 +160,18 @@
    "url": "https://store.steampowered.com/app/1245620/"
   },
   {
-   "appid": 668580,
-   "title": "Atomic Heart",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/668580/capsule_616x353.jpg",
-   "final": "499 руб.",
-   "url": "https://store.steampowered.com/app/668580/"
+   "appid": 1086940,
+   "title": "Baldur's Gate 3",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
+   "final": "1299 руб.",
+   "url": "https://store.steampowered.com/app/1086940/"
+  },
+  {
+   "appid": 1297900,
+   "title": "Gothic 1 Remake",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1297900/capsule_616x353.jpg",
+   "final": "1619 руб.",
+   "url": "https://store.steampowered.com/app/1297900/"
   }
  ]
 }

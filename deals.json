@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:21:23.316Z",
+ "updated": "2026-12-31T18:29:45.700Z",
  "items": [
   {
    "appid": "1154030",
@@ -135,22 +135,31 @@
    "initial": "558 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/1364100/"
+  },
+  {
+   "appid": "600130",
+   "title": "Valfaris",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/600130/capsule_616x353.jpg",
+   "final": "46 руб.",
+   "initial": "465 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/600130/"
   }
  ],
  "top_sales": [
-  {
-   "appid": 2406770,
-   "title": "Bodycam",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/capsule_616x353.jpg",
-   "final": "900 руб.",
-   "url": "https://store.steampowered.com/app/2406770/"
-  },
   {
    "appid": 54029,
    "title": "прайм-статус",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
    "final": "—",
    "url": "https://store.steampowered.com/app/54029/"
+  },
+  {
+   "appid": 2406770,
+   "title": "Bodycam",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/2406770/capsule_616x353.jpg",
+   "final": "900 руб.",
+   "url": "https://store.steampowered.com/app/2406770/"
   },
   {
    "appid": 1245620,
@@ -167,11 +176,11 @@
    "url": "https://store.steampowered.com/app/1086940/"
   },
   {
-   "appid": 1297900,
-   "title": "Gothic 1 Remake",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1297900/capsule_616x353.jpg",
-   "final": "1619 руб.",
-   "url": "https://store.steampowered.com/app/1297900/"
+   "appid": 252490,
+   "title": "Rust",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
+   "final": "849,50 руб.",
+   "url": "https://store.steampowered.com/app/252490/"
   }
  ]
 }

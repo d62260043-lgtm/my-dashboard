@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:30:06.825Z",
+ "updated": "2027-01-01T00:04:33.190Z",
  "items": [
   {
    "appid": "1154030",
@@ -162,6 +162,13 @@
    "url": "https://store.steampowered.com/app/2406770/"
   },
   {
+   "appid": 3853440,
+   "title": "Астра: Твой Виртуальный Ассистент",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/3853440/capsule_616x353.jpg",
+   "final": "764 руб.",
+   "url": "https://store.steampowered.com/app/3853440/"
+  },
+  {
    "appid": 1245620,
    "title": "ELDEN RING",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
@@ -174,13 +181,6 @@
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
    "final": "1299 руб.",
    "url": "https://store.steampowered.com/app/1086940/"
-  },
-  {
-   "appid": 252490,
-   "title": "Rust",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
-   "final": "849,50 руб.",
-   "url": "https://store.steampowered.com/app/252490/"
   }
  ]
 }

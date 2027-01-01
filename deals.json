@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:05:27.361Z",
+ "updated": "2027-01-01T07:56:11.829Z",
  "items": [
   {
    "appid": "1154030",
@@ -20,13 +20,13 @@
    "url": "https://store.steampowered.com/app/632470/"
   },
   {
-   "appid": "373420",
-   "title": "Divinity: Original Sin - Enhanced Edition",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/373420/capsule_616x353.jpg",
-   "final": "69 руб.",
-   "initial": "699 руб.",
-   "discount": 90,
-   "url": "https://store.steampowered.com/app/373420/"
+   "appid": "1250760",
+   "title": "Far Away",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1250760/capsule_616x353.jpg",
+   "final": "220 руб.",
+   "initial": "490 руб.",
+   "discount": 55,
+   "url": "https://store.steampowered.com/app/1250760/"
   },
   {
    "appid": "1458300",
@@ -36,6 +36,15 @@
    "initial": "1000 руб.",
    "discount": 80,
    "url": "https://store.steampowered.com/app/1458300/"
+  },
+  {
+   "appid": "373420",
+   "title": "Divinity: Original Sin - Enhanced Edition",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/373420/capsule_616x353.jpg",
+   "final": "69 руб.",
+   "initial": "699 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/373420/"
   },
   {
    "appid": "70",
@@ -135,25 +144,9 @@
    "initial": "558 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/1364100/"
-  },
-  {
-   "appid": "600130",
-   "title": "Valfaris",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/600130/capsule_616x353.jpg",
-   "final": "46 руб.",
-   "initial": "465 руб.",
-   "discount": 90,
-   "url": "https://store.steampowered.com/app/600130/"
   }
  ],
  "top_sales": [
-  {
-   "appid": 54029,
-   "title": "прайм-статус",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
-   "final": "—",
-   "url": "https://store.steampowered.com/app/54029/"
-  },
   {
    "appid": 2406770,
    "title": "Bodycam",
@@ -162,11 +155,11 @@
    "url": "https://store.steampowered.com/app/2406770/"
   },
   {
-   "appid": 3853440,
-   "title": "Астра: Твой Виртуальный Ассистент",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/3853440/capsule_616x353.jpg",
-   "final": "764 руб.",
-   "url": "https://store.steampowered.com/app/3853440/"
+   "appid": 54029,
+   "title": "прайм-статус",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
+   "final": "—",
+   "url": "https://store.steampowered.com/app/54029/"
   },
   {
    "appid": 1245620,
@@ -181,6 +174,13 @@
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
    "final": "1299 руб.",
    "url": "https://store.steampowered.com/app/1086940/"
+  },
+  {
+   "appid": 252490,
+   "title": "Rust",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
+   "final": "849,50 руб.",
+   "url": "https://store.steampowered.com/app/252490/"
   }
  ]
 }

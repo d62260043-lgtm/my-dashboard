@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:29:31.432Z",
+ "updated": "2027-01-01T22:36:05.664Z",
  "items": [
   {
    "appid": "1154030",
@@ -135,6 +135,15 @@
    "initial": "558 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/1364100/"
+  },
+  {
+   "appid": "600130",
+   "title": "Valfaris",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/600130/capsule_616x353.jpg",
+   "final": "46 руб.",
+   "initial": "465 руб.",
+   "discount": 90,
+   "url": "https://store.steampowered.com/app/600130/"
   }
  ],
  "top_sales": [
@@ -153,6 +162,13 @@
    "url": "https://store.steampowered.com/app/2406770/"
   },
   {
+   "appid": 1086940,
+   "title": "Baldur's Gate 3",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
+   "final": "1299 руб.",
+   "url": "https://store.steampowered.com/app/1086940/"
+  },
+  {
    "appid": 252490,
    "title": "Rust",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/252490/capsule_616x353.jpg",
@@ -165,13 +181,6 @@
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/capsule_616x353.jpg",
    "final": "2339 руб.",
    "url": "https://store.steampowered.com/app/1245620/"
-  },
-  {
-   "appid": 1086940,
-   "title": "Baldur's Gate 3",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
-   "final": "1299 руб.",
-   "url": "https://store.steampowered.com/app/1086940/"
   }
  ]
 }

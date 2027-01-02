@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:10:21.765Z",
+ "updated": "2027-01-02T11:10:41.334Z",
  "items": [
   {
    "appid": "1154030",
@@ -18,6 +18,15 @@
    "initial": "1550 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/632470/"
+  },
+  {
+   "appid": "1458300",
+   "title": "The Gap",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1458300/capsule_616x353.jpg",
+   "final": "200 руб.",
+   "initial": "1000 руб.",
+   "discount": 80,
+   "url": "https://store.steampowered.com/app/1458300/"
   },
   {
    "appid": "373420",
@@ -135,24 +144,15 @@
    "initial": "465 руб.",
    "discount": 90,
    "url": "https://store.steampowered.com/app/600130/"
-  },
-  {
-   "appid": "418240",
-   "title": "Shadow Tactics: Blades of the Shogun",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/418240/capsule_616x353.jpg",
-   "final": "150 руб.",
-   "initial": "1500 руб.",
-   "discount": 90,
-   "url": "https://store.steampowered.com/app/418240/"
   }
  ],
  "top_sales": [
   {
-   "appid": 221100,
-   "title": "DayZ",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/221100/capsule_616x353.jpg",
-   "final": "1255 руб.",
-   "url": "https://store.steampowered.com/app/221100/"
+   "appid": 54029,
+   "title": "прайм-статус",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
+   "final": "—",
+   "url": "https://store.steampowered.com/app/54029/"
   },
   {
    "appid": 2406770,
@@ -162,18 +162,18 @@
    "url": "https://store.steampowered.com/app/2406770/"
   },
   {
-   "appid": 54029,
-   "title": "прайм-статус",
-   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/54029/capsule_616x353.jpg",
-   "final": "—",
-   "url": "https://store.steampowered.com/app/54029/"
-  },
-  {
    "appid": 1086940,
    "title": "Baldur's Gate 3",
    "photo": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/capsule_616x353.jpg",
    "final": "1299 руб.",
    "url": "https://store.steampowered.com/app/1086940/"
+  },
+  {
+   "appid": 72176,
+   "title": "Atomic Heart - Ultimate Edition",
+   "photo": "https://cdn.akamai.steamstatic.com/steam/apps/72176/capsule_616x353.jpg",
+   "final": "—",
+   "url": "https://store.steampowered.com/app/72176/"
   },
   {
    "appid": 1245620,
